@@ -4,7 +4,9 @@
       "WebFetch(domain:crates.io)",
       "Bash(cargo search:*)",
       "Bash(grep:*)",
-      "Bash(find:*)"
+      "Bash(find:*)",
+      "Bash(ai-context)",
+      "Read(/Users/olivergilbey/.config/claude/**)"
     ],
     "deny": []
   }
