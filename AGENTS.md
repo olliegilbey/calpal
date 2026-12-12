@@ -161,7 +161,7 @@ cargo leptos build      # Production WASM build
 - **NeoVim Friendly**: Ollie prefers terminal-based editing, optimize for vim workflows
 
 ### AI Agent Management
-- **Claude Code Evolution**: Allow agents to suggest improvements to the AGENTS.md files as knowledge grows
+- **Agent Evolution**: Allow agents to suggest improvements to the AGENTS.md files as knowledge grows
 - **Memory Optimization**: Claude Code should leverage its own documentation knowledge for best practices  
 - **Controlled Suggestions**: Claude Code can propose architectural changes but must justify with clear reasoning
 - **Context Preservation**: Multiple AGENTS.md files in subdirectories to maintain focused context
