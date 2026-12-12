@@ -44,7 +44,7 @@ cargo test --package fixture-scraper
 
 ```
 calpal/
-├── CLAUDE.md              # 🤖 AI agent context and architecture docs
+├── AGENTS.md              # 🤖 AI agent context and architecture docs (CLAUDE.md imports it)
 ├── README.md              # 📖 This file
 ├── Cargo.toml             # ⚙️  Workspace with bleeding-edge dependencies
 ├── fixture-scraper/       # 🧠 Core parsing & validation (sophisticated!)
@@ -156,7 +156,7 @@ cargo leptos build      # Production WASM build
 - [ ] Implement Springboks scraper using proven headless browser approach
 - [ ] Add calendar export functionality (ICS generation) 
 - [ ] GitHub Actions for automated scraping
-- [ ] Nested CLAUDE.md documentation for growing codebase
+- [ ] Nested AGENTS.md documentation for growing codebase
 
 **🔮 Future Interface**
 - [ ] Axum API server with ValidatedFixture endpoints
